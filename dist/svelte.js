@@ -1,0 +1,1 @@
+import{e as o}from"./chunks/chunk-R2RCE3J3.js";import"./chunks/chunk-PHKIAKHS.js";function e(i,a){let r=o(i,a);return{update(t){r.update(typeof t=="string"?{code:t}:t)},destroy(){r.destroy()}}}var s=e;export{e as archscript,s as default};

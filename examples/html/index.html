@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>ArchScript Diagram</title>
+<div id="diagram"></div>
+
+<!-- Code blocks are drawn automatically. -->
+<pre><code class="language-archscript">
+project Shop
+element service "Orders" as orders
+element database "Orders DB" as db
+relation orders -> db : stores
+</code></pre>
+
+<script src="https://cdn.jsdelivr.net/npm/archscript-diagram@1/dist/archscript.js"></script>
+<script>
+  ArchScript.createDiagram("#diagram", {
+    code: `
+      project Colors
+      element service "API" as api
+      element queue "Jobs" as jobs
+      relation api -> jobs : enqueues
+    `,
+    direction: "right",
+    height: 240,
+    colors: { background: "#fff7ed", nodeStroke: "#9a3412", edge: "#c2410c", kinds: { queue: "#0d9488" } },
+  });
+</script>
+</html>

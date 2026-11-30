@@ -1,0 +1,82 @@
+{
+  "name": "archscript-diagram",
+  "version": "1.1.1",
+  "description": "Architecture diagrams from code: write ArchScript, get an interactive diagram. Works with plain JavaScript, React, Vue, Svelte, Angular and any HTML page.",
+  "keywords": [
+    "architecture",
+    "diagram",
+    "diagrams-as-code",
+    "architecture-as-code",
+    "web-component",
+    "react",
+    "vue",
+    "svelte"
+  ],
+  "license": "SEE LICENSE IN LICENSE.md",
+  "author": "Florian Fenzl",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/schlummer13/archscript-diagram.git"
+  },
+  "bugs": "https://github.com/schlummer13/archscript-diagram/issues",
+  "homepage": "https://archscript.dev/library/",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "jsdelivr": "./dist/archscript.js",
+  "unpkg": "./dist/archscript.js",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./define": {
+      "types": "./dist/define.d.ts",
+      "default": "./dist/define.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "default": "./dist/react.js"
+    },
+    "./vue": {
+      "types": "./dist/vue.d.ts",
+      "default": "./dist/vue.js"
+    },
+    "./svelte": {
+      "types": "./dist/svelte.d.ts",
+      "default": "./dist/svelte.js"
+    },
+    "./dist/*": "./dist/*",
+    "./package.json": "./package.json"
+  },
+  "sideEffects": [
+    "./dist/archscript.js",
+    "./dist/archscript-engine.js",
+    "./dist/index.js",
+    "./dist/define.js",
+    "./dist/chunks/*"
+  ],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE.md",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "vue": ">=3.3"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    }
+  }
+}

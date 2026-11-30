@@ -1,0 +1,25 @@
+{
+  "block": "archscript",
+  "version": "1.1.1",
+  "name": "ArchScript",
+  "description": "Architecture diagram from ArchScript code: zoom, pan and hover for details.",
+  "icon": "workflow",
+  "contentEditor": "code",
+  "template": "```archscript\nproject Demo\n\nelement service \"API\" as api\nelement database \"Database\" as db\n\nrelation api -> db : stores\n```",
+  "props": [
+    {
+      "name": "height",
+      "type": "number",
+      "label": "Height",
+      "hint": "Diagram height in pixels",
+      "default": 440
+    },
+    {
+      "name": "colors",
+      "type": "boolean",
+      "label": "Colors",
+      "hint": "Color elements by category",
+      "default": false
+    }
+  ]
+}
