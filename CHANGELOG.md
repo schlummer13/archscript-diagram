@@ -4,7 +4,8 @@
 
 - The web component and code blocks load the engine only when they come near the viewport (`lazy`)
 - Build paths removed from the engine, repository link added
-- Wiki.js 3 block 1.1.1
+- MIT license
+- Wiki.js 3 block 1.1.2
 
 ## 1.1.0
 

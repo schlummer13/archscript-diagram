@@ -1,6 +1,6 @@
 {
   "block": "archscript",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "name": "ArchScript",
   "description": "Architecture diagram from ArchScript code: zoom, pan and hover for details.",
   "icon": "workflow",

@@ -12,7 +12,7 @@
     "vue",
     "svelte"
   ],
-  "license": "SEE LICENSE IN LICENSE.md",
+  "license": "MIT",
   "author": "Florian Fenzl",
   "repository": {
     "type": "git",
@@ -60,7 +60,7 @@
   "files": [
     "dist",
     "README.md",
-    "LICENSE.md",
+    "LICENSE",
     "THIRD_PARTY_NOTICES.md"
   ],
   "publishConfig": {

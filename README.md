@@ -2,7 +2,7 @@
 
 Architecture diagrams from code. Write [ArchScript](https://archscript.dev), get an
 interactive diagram: automatic layout, zoom, pan and an info card on hover.
-Free for personal and commercial use. Runs entirely in the browser; nothing is sent to a server.
+Free and MIT licensed. Runs entirely in the browser; nothing is sent to a server.
 
 [Documentation](https://archscript.dev/library/) · [Language](https://archscript.dev/docs/) · [Wiki.js](https://archscript.dev/wikijs/) · [GitHub](https://github.com/schlummer13/archscript-diagram)
 
@@ -182,5 +182,5 @@ Found a problem or missing something? [Open an issue](https://github.com/schlumm
 
 ## License
 
-Free for personal and commercial use, not open source; see [LICENSE.md](LICENSE.md) and
+[MIT](LICENSE). Included components keep their own licenses, see
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
